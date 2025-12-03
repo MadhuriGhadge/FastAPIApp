@@ -27,6 +27,7 @@ View feed with captions
 
 Delete your own posts
 
-🎨 Dynamic ImageKit transformations (caption overlay)
+Dynamic ImageKit transformations (caption overlay)
 
-🔄 Session management via st.session_state
+Session management via st.session_state
+
